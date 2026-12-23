@@ -1,0 +1,12 @@
+/* JB Fundição · design tokens
+   Laranja e brasa do logo, alumínio das panelas polidas, ferro da fundição. */
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&display=swap');
+:root{
+  --t:'Bricolage Grotesque','Arial Narrow',Arial,sans-serif; --f:'Instrument Sans',system-ui,Arial,sans-serif;
+  --lar:#F08A24; --lar2:#FFB266; --brasa:#C1701F; --brasa2:#8F4A0C;
+  --alu:#E6E8EA; --alu2:#F5F6F7; --alu3:#D3D7DA; --ferro:#1D1F21; --ferro2:#2A2D30;
+  --tx:#1D1F21; --tx2:#535A60; --lin:#C3C8CC; --bd:#7D858B; --wa:#157A3E;
+  --max:1240px; --pad:clamp(18px,4vw,48px); --sec:clamp(64px,8vw,112px); --hdr:72px;
+  --r1:10px; --r2:16px; --r3:24px;
+  --sh:0 30px 60px -34px rgba(20,24,28,.55); --ease:cubic-bezier(.2,.8,.2,1);
+}

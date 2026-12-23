@@ -1,0 +1,16 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Design system | JB Fundição</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml"><link rel="stylesheet" href="css/tokens.css?v=1"><link rel="stylesheet" href="css/jb.css?v=1">
+<style>.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:14px}.c{border-radius:16px;overflow:hidden;background:#fff}.c i{display:block;height:96px}.c p{padding:12px 14px;font-size:14px}.b{padding:44px 0;border-top:1.5px solid var(--lin)}.b>h2{font:700 1.8rem/1.2 var(--t);margin-bottom:20px}.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.esc{background:var(--ferro);color:#fff;padding:28px;border-radius:24px}.sp i{display:block;height:14px;background:var(--lar);margin:6px 0 14px}</style></head>
+<body><div class="wrap" style="padding-top:48px;padding-bottom:60px">
+<a class="logo" href="index.html" aria-label="Voltar ao site" style="font-size:2.6rem"><img src="assets/logo.svg" alt="" style="height:84px"><span>Fundição<b>JB</b></span></a>
+<h1 class="h2" style="margin:36px 0 12px">Design system</h1><p class="lead" style="margin-bottom:40px">Provisório. Símbolo tirado do vetor do catálogo em PDF.</p>
+<section class="b"><h2>Cores</h2><div class="g" id="cores"></div></section>
+<section class="b"><h2>Tipografia</h2><p class="h2">Bricolage Grotesque nos títulos</p><p style="margin-top:16px">Instrument Sans no texto, 17 px, altura de linha 1,6.</p></section>
+<section class="b"><h2>Botões</h2><div class="row"><a class="btn lar">Principal</a><a class="btn dark">Escuro</a><a class="btn wa">WhatsApp</a><a class="btn line">Contorno</a><button class="lst">Minha lista <i>3</i></button></div><div class="row esc" style="margin-top:14px"><a class="btn lar">Principal</a><a class="btn line">Contorno</a><span class="badge">Aberto agora</span><span class="badge off">Fechado agora</span></div></section>
+<section class="b"><h2>Acabamentos das peças</h2><div class="sws" id="ac"></div></section>
+<section class="b sp"><h2>Régua</h2><p>Largura máxima 1240 px. Cantos de 10, 16 e 24 px. Área de toque de pelo menos 44 px nos controles principais.</p>10<i style="width:10px"></i>16<i style="width:16px"></i>24<i style="width:24px"></i>44<i style="width:44px"></i></section>
+<section class="b"><h2>Movimento</h2><p>Entradas de 0,7 s. O símbolo chega em brasa e esfria. A torre se empilha peça por peça e se abre com a rolagem. A parede de vídeos gira sem parar e só para com uma janela aberta.</p></section>
+</div><script src="js/data.js?v=1"></script><script>
+document.getElementById('cores').innerHTML=[['Laranja JB','#F08A24'],['Brasa','#C1701F'],['Brasa escura','#8F4A0C'],['Alumínio','#E6E8EA'],['Alumínio claro','#F5F6F7'],['Ferro','#1D1F21'],['Cinza','#535A60'],['WhatsApp','#157A3E']].map(([n,c])=>`<div class="c"><i style="background:${c}"></i><p><b>${n}</b><br>${c}</p></div>`).join('');
+document.getElementById('ac').innerHTML=JB_CORES.map(([n,c])=>`<button style="--c:${c}" title="${n}" aria-label="${n}"></button>`).join('');
+</script></body></html>
